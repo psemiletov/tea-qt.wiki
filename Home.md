@@ -1,1 +1,1 @@
-Welcome to the tea-qt wiki!
+## TEA WIKI | ТИА ВИКИ
