@@ -1,1 +1,1 @@
-Welcome to the tea-qt wiki!
+[[Музей TEA]]
