@@ -10,4 +10,4 @@
 | [35.0.1](http://frugalware.org/packages/204037) |  Frugalware Linux | Priyank M. Gosalia |
 | [45.0.0](https://software.opensuse.org/package/tea) |  OpenSUSE | Michael Palimaka |
 | [44.1.1](http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/editors/teaqt/) |  OpenBSD | 	landry / espie / giovanni |
-| 44.1.1 (httpup sync https://raw.githubusercontent.com/timcowchip/LXQT/master/#tea tea) |  Crux | Chris Farrel |
+| 44.1.1 `httpup sync https://raw.githubusercontent.com/timcowchip/LXQT/master/#tea tea` |  Crux | Chris Farrel |
