@@ -10,4 +10,4 @@
 | [45.0.0](https://software.opensuse.org/package/tea) |  OpenSUSE | Michael Palimaka |
 | [44.1.1](http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/editors/teaqt/) |  OpenBSD | 	landry / espie / giovanni |
 | 44.1.1 (httpup sync https://raw.githubusercontent.com/timcowchip/LXQT/master/#tea tea) |  Crux | Chris Farrel |
-    
+|46.0.0 (https://gitlab.com/l2oop/pisi2pkgs/tree/master/tea) | Pisi Linux | L2oop |    
