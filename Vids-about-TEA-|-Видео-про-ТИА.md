@@ -3,3 +3,5 @@
 [Text Editor with Word Processor in Linux - TEA](https://www.youtube.com/watch?v=H3tR5Y2oyTk)
 
 [TEA Text Editor(Best Editor) with hundreds of functions.](https://www.youtube.com/watch?v=DIB8yyZSlIY)
+
+[How to install Tea editor on Ubuntu 18.04](https://youtu.be/w_7bvGt1JvE)
