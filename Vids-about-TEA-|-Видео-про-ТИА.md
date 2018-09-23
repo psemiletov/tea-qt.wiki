@@ -5,3 +5,5 @@
 [TEA Text Editor(Best Editor) with hundreds of functions.](https://www.youtube.com/watch?v=DIB8yyZSlIY)
 
 [How to install Tea editor on Ubuntu 18.04](https://youtu.be/w_7bvGt1JvE)
+
+[How to install Tea Editor on Linux Mint 18.03](https://www.youtube.com/watch?v=PllhIe3t6HM)
