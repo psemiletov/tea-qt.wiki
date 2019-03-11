@@ -13,3 +13,5 @@
 | [44.1.0](https://aur.archlinux.org/packages/tea/) | Arch | hrauch |
 | [44.1.1](http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/editors/teaqt/) | OpenBSD | landry / espie / giovanni |
 | 44.1.1 `httpup sync https://raw.githubusercontent.com/timcowchip/LXQT/master/#tea tea` | Crux | Chris Farrel |
+
+see [https://repology.org/project/tea/versions](https://repology.org/project/tea/versions) for more
