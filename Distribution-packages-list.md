@@ -1,6 +1,6 @@
 | TEA version   |      OS/Distro      |  Maintainer |
 |----------|:-------------:|------:|
-| [48.0.1](https://aur.archlinux.org/packages/tea-qt/) | Arch/AUR | Peter Semiletov |
+| [60.0.1](https://aur.archlinux.org/packages/tea-qt/) | Arch/AUR | Peter Semiletov |
 | [47.0.1](http://svnweb.mageia.org/packages/cauldron/tea/) | Mageia Cauldron | Peter Semiletov |
 | [48.0.0](https://ecsoft2.org/tea-text-editor) | OS/2 | Elbert Pol |
 | [47.0.1](https://gitlab.com/l2oop/pisi2pkgs/tree/master/tea) | Pisi Linux | L2oop |    
