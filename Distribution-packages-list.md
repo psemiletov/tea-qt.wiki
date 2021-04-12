@@ -1,10 +1,9 @@
 | TEA version   |      OS/Distro      |  Maintainer |
 |----------|:-------------:|------:|
 | [60.0.3](https://aur.archlinux.org/packages/tea-qt/) | Arch/AUR | Peter Semiletov |
-| [48.0.0](https://ecsoft2.org/tea-text-editor) | OS/2 | Elbert Pol |
+| [60.0.2](https://ecsoft2.org/tea-text-editor) | OS/2 | Elbert Pol |
 | [60.0.3](https://ports.macports.org/port/tea/summary) | Mac | Ryan Schmidt |
 | [47.0.1](http://svnweb.mageia.org/packages/cauldron/tea/) | Mageia Cauldron | Peter Semiletov |
-| [47.0.1](https://gitlab.com/l2oop/pisi2pkgs/tree/master/tea) | Pisi Linux | L2oop |    
 | [46.0.0](http://www.freshports.org/editors/tea) | FreeBSD | Danilo |
 | [39.0.0](http://puppylinux.org/wikka/tea) | Puppy Linux | Tobias Quathamer |
 | [47.0.1](https://packages.debian.org/sid/tea) | Debian | Tobias Quathamer |
