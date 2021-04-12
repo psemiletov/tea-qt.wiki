@@ -4,7 +4,7 @@
 | [60.0.2](https://ecsoft2.org/tea-text-editor) | OS/2 | Elbert Pol |
 | [60.0.3](https://ports.macports.org/port/tea/summary) | Mac | Ryan Schmidt |
 | [47.0.1](http://svnweb.mageia.org/packages/cauldron/tea/) | Mageia Cauldron | Peter Semiletov |
-| [46.0.0](http://www.freshports.org/editors/tea) | FreeBSD | Danilo |
+| [50.1.0](http://www.freshports.org/editors/tea) | FreeBSD | Danilo |
 | [39.0.0](http://puppylinux.org/wikka/tea) | Puppy Linux | Tobias Quathamer |
 | [47.0.1](https://packages.debian.org/sid/tea) | Debian | Tobias Quathamer |
 | [45.0.2](http://packages.altlinux.org/en/Sisyphus/srpms/tea) | ALT Linux | Vitaly Lipatov |
